@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Review product price, availability, and specifications at Jibson, then order directly on WhatsApp."
+    />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Product details — Jibson</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23214b3b'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='Arial' font-weight='800' font-size='38' fill='%23d7ed92'%3Ej.%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="announcement" role="region" aria-label="Store announcement">
+      <p>
+        <span class="announcement-dot" aria-hidden="true"></span>
+        Free delivery on your first order&nbsp;·&nbsp;100% genuine products with 12-month warranty
+      </p>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Jibson home">jibson<span>.</span></a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="index.html#new-arrivals">New in</a>
+        <a href="shop.html?category=phones">Phones</a>
+        <a href="shop.html?category=cases">Cases</a>
+        <a href="shop.html?category=audio">Audio</a>
+        <a href="shop.html?category=charging">Charging</a>
+        <a href="shop.html?category=wearables">Wearables</a>
+        <a href="shop.html?category=deals" class="nav-deal">Deals</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button search-trigger" type="button" aria-label="Search products" aria-expanded="false" aria-controls="search-bar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        </button>
+        <a class="icon-button" href="profile.html" aria-label="Your profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" /></svg>
+        </a>
+        <a class="icon-button hide-sm" href="index.html#store-info" aria-label="Store location">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.6-6-10a6 6 0 1 1 12 0c0 4.4-6 10-6 10Z" /><circle cx="12" cy="11" r="2.2" /></svg>
+        </a>
+        <button class="icon-button cart-button" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z" /><path d="M9 7a3 3 0 0 1 6 0" /></svg>
+          <span class="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Quick search drawer -->
+    <div class="search-drawer" id="search-bar" hidden>
+      <div class="search-drawer-inner">
+        <form class="search-form" action="shop.html" method="get" role="search">
+          <svg class="search-form-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+          <input
+            type="search"
+            name="q"
+            id="quick-search-input"
+            placeholder="Search iPhone 17 Pro Max, MagSafe, earbuds, power bank..."
+            autocomplete="off"
+          />
+          <button class="search-submit" type="submit">Search</button>
+          <button class="search-close" type="button" aria-label="Close search">&times;</button>
+        </form>
+        <div class="search-suggestions" id="quick-search-results" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <main class="pdp-page">
+      <div class="pdp-shell" id="pdp-root"></div>
+
+      <section class="pdp-related" aria-labelledby="related-title">
+        <div class="pdp-related-inner">
+          <div class="section-head">
+            <div>
+              <p class="section-eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                More from Jibson
+              </p>
+              <h2 id="related-title">You may also like.</h2>
+            </div>
+            <a class="text-link" href="shop.html">View full catalog <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="product-grid" id="related-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="wordmark footer-wordmark" href="index.html" aria-label="Jibson home">jibson<span>.</span></a>
+            <p class="footer-tagline">
+              Genuine phones, cases, chargers, audio and smart accessories — handpicked in Ibadan
+              and delivered nationwide.
+            </p>
+            <div class="footer-socials" aria-label="Jibson social media">
+              <a href="https://instagram.com/jibson_gadgets" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@jibson_gadgets)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" /></svg>
+              </a>
+              <a href="https://wa.me/2348107708994" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.5 8.5 0 0 1-12.4 7.5L4 20.5l1.2-4a8.5 8.5 0 1 1 15.3-4.7Z" /></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Categories</h3>
+            <ul>
+              <li><a href="shop.html?category=phones">Phones</a></li>
+              <li><a href="shop.html?category=cases">Cases &amp; protection</a></li>
+              <li><a href="shop.html?category=audio">Audio</a></li>
+              <li><a href="shop.html?category=charging">Chargers &amp; cables</a></li>
+              <li><a href="shop.html?category=wearables">Smartwatches</a></li>
+              <li><a href="shop.html?category=power-banks">Power banks</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Store &amp; help</h3>
+            <ul>
+              <li><a href="index.html#why-jibson">12-month warranty</a></li>
+              <li><a href="index.html#reviews">Verified reviews</a></li>
+              <li><a href="index.html#store-info">Store directions</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul class="footer-contact-list">
+              <li><span>Call / WhatsApp</span><a href="tel:+2348107708994">+234 810 770 8994</a></li>
+              <li><span>Visit us</span><a href="index.html#store-info">Olaiya Shopping Complex, Behind Lagos Garage, along World Oil Filling Station, Ibadan</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Jibson Gadgets &amp; Accessories. All rights reserved.</p>
+          <div class="footer-bottom-meta">
+            <span>Bank transfer &middot; Card &middot; Walk-in pickup</span>
+            <a class="back-top" href="#">Back to top <span aria-hidden="true">↑</span></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/analytics.js" defer></script>
+    <script src="js/catalog-data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/product.js" defer></script>
+  </body>
+</html>

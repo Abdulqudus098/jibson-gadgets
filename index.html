@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Jibson — genuine iPhones, gaming consoles, cases, chargers, audio and smart accessories in Ibadan, Nigeria. 12-month warranty and direct WhatsApp ordering."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Jibson" />
+    <meta property="og:title" content="Jibson — Genuine Gadgets & Accessories (Ibadan)" />
+    <meta
+      property="og:description"
+      content="Shop genuine iPhones, gaming, cases, chargers, audio and smartwatches in Naira. Walk-in pickup at Olaiya Shopping Complex, Ibadan or nationwide delivery."
+    />
+    <meta property="og:image" content="assets/hero/iphone-17-pro-max-hand.jpg" />
+    <meta name="theme-color" content="#f6f5f0" />
+    <title>Jibson — Genuine Gadgets &amp; Accessories | Ibadan, Nigeria</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ElectronicsStore",
+        "name": "Jibson Gadgets & Accessories",
+        "telephone": "+2348107708994",
+        "email": "hello@jibson.ng",
+        "priceRange": "₦₦",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Olaiya Shopping Complex, Behind Lagos Garage, along World Oil Filling Station",
+          "addressLocality": "Ibadan",
+          "addressRegion": "Oyo",
+          "addressCountry": "NG"
+        },
+        "openingHours": ["Mo-Fr 09:00-19:00", "Sa 10:00-18:00"],
+        "sameAs": ["https://instagram.com/jibson_gadgets"]
+      }
+    </script>
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23214b3b'/%3E%3Ctext x='50%25' y='62%25' text-anchor='middle' font-family='Arial' font-weight='800' font-size='38' fill='%23d7ed92'%3Ej.%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- ============ ANNOUNCEMENT BAR ============ -->
+    <div class="announcement" role="region" aria-label="Store announcement">
+      <p>
+        <span class="announcement-dot" aria-hidden="true"></span>
+        Free delivery on your first order&nbsp;·&nbsp;100% genuine products with 12-month warranty
+      </p>
+    </div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Jibson home">jibson<span>.</span></a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a href="#new-arrivals">New in</a>
+        <a href="shop.html?category=phones">Phones</a>
+        <a href="shop.html?category=cases">Cases</a>
+        <a href="shop.html?category=audio">Audio</a>
+        <a href="shop.html?category=charging">Charging</a>
+        <a href="shop.html?category=wearables">Wearables</a>
+        <a href="shop.html?category=deals" class="nav-deal">Deals</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-button search-trigger" type="button" aria-label="Search products" aria-expanded="false" aria-controls="search-bar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+        </button>
+        <a class="icon-button" href="profile.html" aria-label="Your profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" /></svg>
+        </a>
+        <button class="icon-button cart-button" type="button" aria-label="Open cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z" /><path d="M9 7a3 3 0 0 1 6 0" /></svg>
+          <span class="cart-count" hidden>0</span>
+        </button>
+        <button class="icon-button menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" /></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ============ QUICK SEARCH BAR ============ -->
+    <div class="search-drawer" id="search-bar" hidden>
+      <div class="search-drawer-inner">
+        <form class="search-form" action="shop.html" method="get" role="search">
+          <svg class="search-form-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+          <input
+            type="search"
+            name="q"
+            id="quick-search-input"
+            placeholder="Search iPhone 17 Pro Max, MagSafe, earbuds, power bank..."
+            autocomplete="off"
+          />
+          <button class="search-submit" type="submit">Search</button>
+          <button class="search-close" type="button" aria-label="Close search">&times;</button>
+        </form>
+        <div class="search-suggestions" id="quick-search-results" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <!-- Left: copy -->
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="eyebrow-badge">New</span>
+              iPhone 17 Pro Max &amp; accessories just landed
+            </p>
+
+            <h1 id="hero-title">
+              Upgrade your
+              <span class="h1-accent">everyday</span>
+              tech.
+            </h1>
+
+            <p class="hero-description">
+              Genuine iPhones, cases, chargers, audio and smart accessories — handpicked by Jibson
+              and delivered fast to your door.
+            </p>
+
+            <div class="hero-actions">
+              <a class="button button-primary" href="shop.html">
+                Shop gadgets
+                <span class="button-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg>
+                </span>
+              </a>
+              <a class="button button-ghost" href="#shop">Browse categories</a>
+            </div>
+
+            <ul class="trust-list" aria-label="Why shop with Jibson">
+              <li>
+                <span class="trust-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12 2.2 2.2 4.2-4.4" /></svg>
+                </span>
+                <span><strong>100% genuine</strong>Sealed &amp; verified</span>
+              </li>
+              <li>
+                <span class="trust-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
+                </span>
+                <span><strong>12-month</strong>Warranty included</span>
+              </li>
+              <li>
+                <span class="trust-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" /><circle cx="7" cy="17.5" r="1.8" /><circle cx="17" cy="17.5" r="1.8" /></svg>
+                </span>
+                <span><strong>Fast delivery</strong>Same-day available</span>
+              </li>
+            </ul>
+
+            <div class="social-proof">
+              <div class="avatar-stack" aria-hidden="true">
+                <span class="avatar avatar-one">T</span>
+                <span class="avatar avatar-two">M</span>
+                <span class="avatar avatar-three">A</span>
+                <span class="avatar avatar-more">+</span>
+              </div>
+              <p>
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <strong>4.9/5</strong> from 12,000+ happy customers
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: 3D iPhone 17 Pro Max in hand stage -->
+          <div class="hero-stage is-ready" id="hero-stage">
+            <div class="stage-glow" aria-hidden="true"></div>
+            <div class="stage-ring stage-ring-one" aria-hidden="true"></div>
+            <div class="stage-ring stage-ring-two" aria-hidden="true"></div>
+
+            <div class="hero-visual">
+              <img
+                src="assets/hero/iphone-17-pro-max-hand.jpg"
+                alt="Hand holding the Cosmic Orange iPhone 17 Pro Max showing its full-width triple camera bar"
+                width="1024"
+                height="1024"
+                fetchpriority="high"
+              />
+            </div>
+
+            <!-- Floating info cards -->
+            <div class="float-card card-product">
+              <span class="card-thumb" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3" /><path d="M10 6h4" /></svg>
+              </span>
+              <span class="card-text">
+                <strong>iPhone 17 Pro Max</strong>
+                <small>Cosmic Orange · 256GB+</small>
+              </span>
+              <span class="card-pill">In stock</span>
+            </div>
+
+            <div class="float-card card-camera">
+              <span class="card-kicker">Pro camera bar</span>
+              <strong>48MP</strong>
+              <small>Triple Fusion · 8× zoom</small>
+            </div>
+
+            <div class="float-card card-rating">
+              <span class="rating-score">4.9</span>
+              <span class="card-text">
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <small>2.3k verified reviews</small>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Brand strip -->
+        <div class="brand-strip" aria-label="Brands we stock">
+          <span class="brand-label">Official stockist of</span>
+          <ul class="brand-list">
+            <li>Apple</li>
+            <li>Samsung</li>
+            <li>Anker</li>
+            <li>Belkin</li>
+            <li>JBL</li>
+            <li>Spigen</li>
+            <li>Oraimo</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ============ SHOP BY CATEGORY ============ -->
+      <section class="categories" id="shop" aria-labelledby="categories-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Shop by category</p>
+            <h2 id="categories-title">Find exactly what<br />your tech needs.</h2>
+          </div>
+          <div class="section-head-aside">
+            <p>From the latest phones to the little things that keep them going — browse by category and get straight to it.</p>
+            <a class="text-link" href="shop.html">
+              View all products
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="category-grid">
+          <!-- Featured: Phones -->
+          <a class="category-card card-feature reveal" href="shop.html?category=phones">
+            <div class="category-info">
+              <span class="category-count">48 products</span>
+              <h3>Phones</h3>
+              <p>The newest iPhones and flagships — sealed, genuine and ready to go.</p>
+              <span class="category-cta">
+                Shop phones
+                <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              </span>
+            </div>
+            <img src="assets/categories/phones.jpg" alt="" loading="lazy" />
+            <span class="category-badge">New arrivals</span>
+          </a>
+
+          <a class="category-card reveal" href="shop.html?category=cases">
+            <div class="category-info">
+              <span class="category-count">120+ styles</span>
+              <h3>Cases &amp; protection</h3>
+            </div>
+            <img src="assets/categories/cases.jpg" alt="" loading="lazy" />
+            <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+          </a>
+
+          <a class="category-card reveal" href="shop.html?category=audio">
+            <div class="category-info">
+              <span class="category-count">36 products</span>
+              <h3>Audio</h3>
+            </div>
+            <img src="assets/categories/audio.jpg" alt="" loading="lazy" />
+            <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+          </a>
+
+          <a class="category-card reveal" href="shop.html?category=charging">
+            <div class="category-info">
+              <span class="category-count">54 products</span>
+              <h3>Chargers &amp; cables</h3>
+            </div>
+            <img src="assets/categories/charging.jpg" alt="" loading="lazy" />
+            <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+          </a>
+
+          <a class="category-card reveal" href="shop.html?category=wearables">
+            <div class="category-info">
+              <span class="category-count">22 products</span>
+              <h3>Smartwatches</h3>
+            </div>
+            <img src="assets/categories/wearables.jpg" alt="" loading="lazy" />
+            <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+          </a>
+
+          <!-- Wide: Power banks -->
+          <a class="category-card card-wide reveal" href="shop.html?category=power-banks">
+            <div class="category-info">
+              <span class="category-count">18 products</span>
+              <h3>Power banks</h3>
+              <p>Never run flat again — slim MagSafe packs to travel-size powerhouses.</p>
+              <span class="category-cta">
+                Shop power
+                <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              </span>
+            </div>
+            <img src="assets/categories/powerbanks.jpg" alt="" loading="lazy" />
+          </a>
+
+          <!-- Promo: Deals -->
+          <a class="category-card card-deal reveal" href="shop.html?category=deals">
+            <div class="deal-content">
+              <span class="deal-kicker">Bundle &amp; save</span>
+              <h3>Up to <strong>30% off</strong><br />phone + accessory bundles</h3>
+              <span class="category-cta">
+                Shop deals
+                <span class="cta-arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" /></svg></span>
+              </span>
+            </div>
+            <div class="deal-visual" aria-hidden="true">
+              <span class="deal-ring"></span>
+              <span class="deal-percent">-30<small>%</small></span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Quick links: compact chips for smaller categories -->
+        <nav class="category-chips reveal" aria-label="More categories">
+          <span>Also shopping for:</span>
+          <a href="shop.html?category=screen-protectors">Screen protectors</a>
+          <a href="shop.html?category=tablets">Tablets &amp; iPads</a>
+          <a href="shop.html?category=speakers">Bluetooth speakers</a>
+          <a href="shop.html?category=car">Car accessories</a>
+          <a href="shop.html?category=gaming">Gaming</a>
+          <a href="shop.html?category=smart-home">Smart home</a>
+        </nav>
+      </section>
+
+      <!-- ============ WHY SHOP WITH JIBSON ============ -->
+      <section class="why-jibson" aria-labelledby="why-jibson-title">
+        <div class="why-jibson-head reveal">
+          <p class="section-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> The Jibson promise</p>
+          <h2 id="why-jibson-title">Why shop with Jibson?</h2>
+          <p>Verified products, clear coverage and delivery options you can choose from.</p>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card reveal">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6L12 3Z" /><path d="m8.8 12 2.2 2.2 4.2-4.4" /></svg>
+            </span>
+            <div>
+              <span class="benefit-label">Product authenticity</span>
+              <h3>100% genuine</h3>
+              <p>Sealed, verified products from trusted brands.</p>
+            </div>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></svg>
+            </span>
+            <div>
+              <span class="benefit-label">Peace of mind</span>
+              <h3>12-month warranty</h3>
+              <p>Coverage included with every eligible purchase.</p>
+            </div>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" /><circle cx="7" cy="17.5" r="1.8" /><circle cx="17" cy="17.5" r="1.8" /></svg>
+            </span>
+            <div>
+              <span class="benefit-label">Delivery options</span>
+              <h3>Fast to your door</h3>
+              <p>Same-day delivery available when the item is eligible.</p>
+            </div>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 9.5 12 5l8 4.5M6 10v7M10 10v7M14 10v7M18 10v7M4 17h16M3 20h18" /></svg>
+            </span>
+            <div>
+              <span class="benefit-label">Official stockist</span>
+              <h3>Brands you trust</h3>
+              <p>Shop Apple, Samsung, Anker, JBL and more.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ PROMOTIONS / NEW ARRIVALS ============ -->
+      <section class="promotions" id="new-arrivals" aria-labelledby="promotions-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              New arrivals &amp; current offers
+            </p>
+            <h2 id="promotions-title">Fresh in stock.<br />Honest offers only.</h2>
+          </div>
+          <div class="section-head-aside">
+            <p>
+              Curated directly by the Jibson team — only genuine in-stock arrivals and real offers
+              we stand behind.
+            </p>
+            <div class="promo-tabs" role="tablist" aria-label="Filter promotions and new arrivals">
+              <button class="promo-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+                All featured
+              </button>
+              <button class="promo-tab" type="button" role="tab" aria-selected="false" data-filter="new">
+                New arrivals
+              </button>
+              <button class="promo-tab" type="button" role="tab" aria-selected="false" data-filter="offer">
+                Current offers
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Owner-curated spotlight offer (auto-hidden when disabled in js/promotions-data.js) -->
+        <div id="featured-offer-slot" class="reveal"></div>
+
+        <!-- Owner-curated product grid -->
+        <div id="promotions-grid" class="product-grid" aria-live="polite"></div>
+      </section>
+
+      <!-- ============ WHY SHOP WITH JIBSON ============ -->
+      <section class="why-jibson" id="why-jibson" aria-labelledby="why-title">
+        <div class="why-inner">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Why shop with Jibson
+              </p>
+              <h2 id="why-title">Genuine tech.<br />Zero guesswork.</h2>
+            </div>
+            <div class="section-head-aside">
+              <p>
+                Buying gadgets shouldn't feel like a gamble. Here is exactly what backs every order
+                you place with Jibson.
+              </p>
+            </div>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card pillar-highlight reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6L12 3Z" />
+                  <path d="m8.8 12 2.2 2.2 4.2-4.4" />
+                </svg>
+              </div>
+              <span class="pillar-tag">Verified authenticity</span>
+              <h3>100% genuine, checkable before you accept</h3>
+              <p>
+                Every phone and accessory arrives factory-sealed with verifiable IMEI and serial
+                numbers — never clones or concealed refurbs.
+              </p>
+              <span class="pillar-meta">Serial / IMEI check on delivery or pickup</span>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" />
+                  <circle cx="7" cy="17.5" r="1.8" />
+                  <circle cx="17" cy="17.5" r="1.8" />
+                </svg>
+              </div>
+              <span class="pillar-tag">Flexible delivery</span>
+              <h3>Same-day dispatch &amp; insured nationwide shipping</h3>
+              <p>
+                Fast doorstep delivery within Ibadan, tracked waybill shipping to every state in
+                Nigeria, or free walk-in store pickup.
+              </p>
+              <span class="pillar-meta">Same-day Ibadan · 1–3 days nationwide</span>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L4 20l1.1-4.3A8.5 8.5 0 1 1 21 11.5Z" />
+                  <path d="M9 11.5h6M9 14.5h4" />
+                </svg>
+              </div>
+              <span class="pillar-tag">Real human support</span>
+              <h3>After-sales help that actually answers</h3>
+              <p>
+                Need help picking a charger, transferring data, or claiming warranty? Talk directly
+                to our trained team on WhatsApp, phone, or in-store.
+              </p>
+              <span class="pillar-meta">Mon–Sat · 9:00am – 7:00pm WAT</span>
+            </article>
+
+            <article class="pillar-card reveal">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="5" width="18" height="14" rx="3" />
+                  <path d="M3 10h18M7 15h4" />
+                </svg>
+              </div>
+              <span class="pillar-tag">Clear warranty &amp; payment</span>
+              <h3>12-month warranty &amp; receipt on every order</h3>
+              <p>
+                Pay via instant transfer, card, or eligible pay-on-delivery. Every purchase comes
+                with an official Jibson receipt and clear 7-day exchange window.
+              </p>
+              <span class="pillar-meta">No hidden charges · Official receipt</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TRUST & CUSTOMER PROOF ============ -->
+      <section class="trust-proof" id="reviews" aria-labelledby="trust-title">
+        <div class="section-head reveal">
+          <div>
+            <p class="section-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Trust &amp; customer proof
+            </p>
+            <h2 id="trust-title">Real buyers.<br />Verifiable store.</h2>
+          </div>
+
+          <div class="rating-summary" id="rating-summary">
+            <div class="rating-summary-score">
+              <strong data-trust-score>4.9</strong>
+              <span>/5</span>
+            </div>
+            <div class="rating-summary-meta">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <p>
+                <strong data-trust-count>2,300+</strong>
+                <span data-trust-source>Approved Google &amp; WhatsApp buyer reviews</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Owner-approved reviews grid (rendered from js/trust-data.js) -->
+        <div id="reviews-grid" class="reviews-grid reveal"></div>
+
+        <!-- Verifiable business details bar -->
+        <div class="business-bar reveal" aria-label="Verifiable business details">
+          <div class="business-bar-head">
+            <span class="business-verified-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6L12 3Z" />
+                <path d="m8.8 12 2.2 2.2 4.2-4.4" />
+              </svg>
+              Verifiable business details
+            </span>
+            <p>Visit us in person, verify our details, or message our team before you pay.</p>
+          </div>
+          <dl id="business-details-list" class="business-grid"></dl>
+        </div>
+      </section>
+
+      <!-- ============ STORE INFORMATION ============ -->
+      <section class="store-info" id="store-info" aria-labelledby="store-title">
+        <div class="store-inner">
+          <div class="section-head reveal">
+            <div>
+              <p class="section-eyebrow">
+                <span class="eyebrow-dot" aria-hidden="true"></span>
+                Visit the store
+              </p>
+              <h2 id="store-title">Drop by in person.<br />Test before you buy.</h2>
+            </div>
+            <div class="section-head-aside">
+              <p>
+                Prefer to inspect your device in person or pick up an online order? Visit our
+                walk-in store — our team is happy to help.
+              </p>
+            </div>
+          </div>
+
+          <div class="store-grid">
+            <!-- Left: Address, hours & direct actions -->
+            <div class="store-card reveal" id="store-details-card"></div>
+
+            <!-- Right: Map & directions -->
+            <div class="store-map-col reveal" id="store-map-col"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer" id="footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="wordmark footer-wordmark" href="#" aria-label="Jibson home">jibson<span>.</span></a>
+            <p class="footer-tagline">
+              Genuine phones, cases, chargers, audio and smart accessories — handpicked in Ibadan
+              and delivered nationwide.
+            </p>
+            <div class="footer-socials" aria-label="Jibson social media">
+              <a
+                href="https://instagram.com/jibson_gadgets"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram (@jibson_gadgets)"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/2348107708994?text=Hi%20Jibson%2C%20I%20have%20a%20question%20about%20a%20product."
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.5 11.8a8.5 8.5 0 0 1-12.4 7.5L4 20.5l1.2-4a8.5 8.5 0 1 1 15.3-4.7Z" />
+                  <path d="M9.5 9.2c.2-.4.5-.4.8-.4h.6c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.1.1-.1.3 0 .5.4.8 1.2 1.5 2 1.9.2.1.4.1.5 0l.6-.5c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.6c0 .3 0 .6-.4.8-.6.4-1.5.6-2.7.2-1.8-.6-3.7-2.4-4.3-4.2-.4-1.2-.2-2.1.2-2.7Z" />
+                </svg>
+              </a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M14 4v10.5a3.5 3.5 0 1 1-2.5-3.35V8.1a6.5 6.5 0 1 0 5.5 6.4V9.3a6.2 6.2 0 0 0 3.5 1.1V7.5A3.8 3.8 0 0 1 17 4h-3Z" />
+                </svg>
+              </a>
+              <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 4l16 16M20 4 4 20" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3>Categories</h3>
+            <ul>
+              <li><a href="shop.html?category=phones">Phones</a></li>
+              <li><a href="shop.html?category=cases">Cases &amp; protection</a></li>
+              <li><a href="shop.html?category=audio">Audio</a></li>
+              <li><a href="shop.html?category=charging">Chargers &amp; cables</a></li>
+              <li><a href="shop.html?category=wearables">Smartwatches</a></li>
+              <li><a href="shop.html?category=power-banks">Power banks</a></li>
+              <li><a href="shop.html?category=gaming">Gaming</a></li>
+              <li><a href="shop.html?category=deals">Deals &amp; bundles</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Policies &amp; help</h3>
+            <ul>
+              <li><a href="#why-jibson">12-month warranty policy</a></li>
+              <li><a href="#why-jibson">Returns &amp; 7-day exchange</a></li>
+              <li><a href="#why-jibson">Delivery &amp; store pickup</a></li>
+              <li><a href="#reviews">Verified buyer reviews</a></li>
+              <li><a href="#footer">Privacy policy</a></li>
+              <li><a href="#footer">Terms of service</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact &amp; store</h3>
+            <ul class="footer-contact-list">
+              <li>
+                <span>Call / WhatsApp</span>
+                <a href="tel:+2348107708994">+234 810 770 8994</a>
+              </li>
+              <li>
+                <span>Email</span>
+                <a href="mailto:hello@jibson.ng">hello@jibson.ng</a>
+              </li>
+              <li>
+                <span>Visit us</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Olaiya+Shopping+Complex+World+Oil+Filling+Station+Ibadan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Olaiya Shopping Complex, Behind Lagos Garage, along World Oil Filling Station,
+                  Ibadan
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="footer-year">2026</span> Jibson Gadgets &amp; Accessories. All rights reserved.</p>
+          <div class="footer-bottom-meta">
+            <span>Bank transfer &middot; Card &middot; Walk-in pickup</span>
+            <a class="back-top" href="#">Back to top <span aria-hidden="true">↑</span></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div id="cart-toast" class="cart-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="js/analytics.js" defer></script>
+    <script src="js/catalog-data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/promotions-data.js" defer></script>
+    <script src="js/trust-data.js" defer></script>
+    <script src="js/store-data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
